@@ -53,4 +53,4 @@ If you want, you can add your direct Tableau Public dashboard link here:
 
 ## Author
 
-Created as a portfolio dashboard project to demonstrate business intelligence and data visualization skills using Tableau.
+Created as portfolio dashboard project to demonstrate business intelligence and data visualization skills using Tableau .
